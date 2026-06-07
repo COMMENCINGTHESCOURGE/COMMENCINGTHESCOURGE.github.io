@@ -135,6 +135,172 @@
             </div>
         </section>
 
+        <!-- Mathematical Substrates & Verification Section -->
+        <section id="math-dashboard" class="math-section">
+            <div class="section-header">
+                <h2 class="section-title">Deterministic Substrates & Dialectical Verification</h2>
+                <p class="section-subtitle">Real-time mathematical telemetry analyzing system bounds, hardware drift, and funding constraints.</p>
+            </div>
+
+            <div class="math-grid">
+                <!-- Dialectical Vinculum Simulator Card -->
+                <div class="math-card" id="math-vinculum">
+                    <div class="system-tag">VINCULUM / ADVOCACY DIALECTIC</div>
+                    <h3 class="math-card-title">
+                        Dialectical Vinculum State
+                        <span id="vin-status" class="repo-type" style="background: rgba(0, 240, 255, 0.15); border-color: var(--cyan-accent); color: var(--cyan-accent);">ACTIVE</span>
+                    </h3>
+                    <div class="math-equation">
+                        B_R = &sigma;(Substrate) &times; (Cohesion &times; Permeability) / (Density + Oxidation + 1e-6)
+                    </div>
+
+                    <div class="simulator-controls">
+                        <div class="control-group">
+                            <div class="control-label">
+                                <span>Cohesion (C)</span>
+                                <span id="val-cohesion">0.85</span>
+                            </div>
+                            <input type="range" class="control-slider" id="slider-cohesion" min="0" max="1" step="0.05" value="0.85">
+                        </div>
+                        <div class="control-group">
+                            <div class="control-label">
+                                <span>Density (D)</span>
+                                <span id="val-density">0.30</span>
+                            </div>
+                            <input type="range" class="control-slider" id="slider-density" min="0.01" max="5.0" step="0.05" value="0.30">
+                        </div>
+                        <div class="control-group">
+                            <div class="control-label">
+                                <span>Permeability (P)</span>
+                                <span id="val-permeability">0.75</span>
+                            </div>
+                            <input type="range" class="control-slider" id="slider-permeability" min="0" max="1.5" step="0.05" value="0.75">
+                        </div>
+                    </div>
+
+                    <div class="action-row">
+                        <button class="action-btn action-btn-danger" id="btn-attack">Inject Devil's Advocate</button>
+                        <button class="action-btn action-btn-primary" id="btn-stabilize">Stabilize Vinculum</button>
+                    </div>
+
+                    <div class="graph-container">
+                        <canvas id="vinculum-chart" class="graph-canvas"></canvas>
+                    </div>
+                    
+                    <div style="font-size: 0.8rem; color: var(--text-muted); display: flex; justify-content: space-between;">
+                        <span>Bound Ratio: <strong id="val-bound-ratio" class="gradient-text">0.000000</strong></span>
+                        <span id="val-substrate-type">infrastructure (saturation/exhaustion)</span>
+                    </div>
+                </div>
+
+                <!-- Hardware Non-Determinism Card -->
+                <div class="math-card" id="math-drift">
+                    <div class="system-tag">HARDWARE DRIFT vs INTEGER SIEVE</div>
+                    <h3 class="math-card-title">Deterministic Parity</h3>
+                    <p class="system-card-desc" style="margin-bottom:0.5rem; font-size:0.85rem;">
+                        Floating-point operations diverge between GPU architectures. Exact integer sieves guarantee absolute mathematical parity.
+                    </p>
+                    
+                    <div class="drift-panel">
+                        <div class="drift-header">
+                            <span>Platform/HW</span>
+                            <span>Float Drift</span>
+                            <span>Integer Sieve</span>
+                        </div>
+                        <div class="drift-row">
+                            <span>Local CPU (x86_64)</span>
+                            <span class="drift-stable" id="drift-cpu-float">0.0000%</span>
+                            <span class="drift-stable">0.0000%</span>
+                        </div>
+                        <div class="drift-row">
+                            <span>NVIDIA GPU (Colab)</span>
+                            <span class="drift-warning" id="drift-nvidia-float">0.0000%</span>
+                            <span class="drift-stable">0.0000%</span>
+                        </div>
+                        <div class="drift-row">
+                            <span>AMD GPU (ASUS Local)</span>
+                            <span class="drift-stable" id="drift-amd-float">0.0000%</span>
+                            <span class="drift-stable">0.0000%</span>
+                        </div>
+                        <div class="drift-row">
+                            <span>TPU v4 (Lightning AI)</span>
+                            <span class="drift-stable" id="drift-tpu-float">0.0000%</span>
+                            <span class="drift-stable">0.0000%</span>
+                        </div>
+                    </div>
+
+                    <div class="action-row">
+                        <button class="action-btn action-btn-primary" id="btn-drift-run">Run Iteration Step (+100)</button>
+                        <button class="action-btn" id="btn-drift-reset">Reset</button>
+                    </div>
+                    
+                    <div style="font-size: 0.8rem; color: var(--text-muted); border-top: 1px solid rgba(255,255,255,0.05); padding-top: 0.5rem;">
+                        Accumulated Sieve Iterations: <strong id="val-drift-steps">0</strong>
+                    </div>
+                </div>
+
+                <!-- Resource Sieve Card -->
+                <div class="math-card" id="math-sieve">
+                    <div class="system-tag">SUBSTRATE DELTA SIEVE OPTIMIZATION</div>
+                    <h3 class="math-card-title">Grants & Funding Allocator</h3>
+                    <p class="system-card-desc" style="margin-bottom:0.5rem; font-size:0.85rem;">
+                        Pass candidate funds through Angular, Statistical, and Symbolic delta sieves to optimize equipment purchasing.
+                    </p>
+
+                    <div style="display:flex; flex-direction:column; gap:0.5rem;" id="allocation-candidates">
+                        <div class="alloc-item active">
+                            <input type="checkbox" class="alloc-checkbox" checked data-id="grants-sbir" data-cost="150000" data-align="0.95" data-com="true">
+                            <div class="alloc-info">
+                                <span class="alloc-name">NSF SBIR Phase I</span>
+                                <span class="alloc-meta">Academic/R&D compliance</span>
+                            </div>
+                            <div class="alloc-metrics">
+                                <span style="font-weight:600;">$150k</span>
+                                <span class="drift-stable">Sieve Pass</span>
+                            </div>
+                        </div>
+                        <div class="alloc-item">
+                            <input type="checkbox" class="alloc-checkbox" data-id="sponsors-horde" data-cost="80000" data-align="0.45" data-com="false">
+                            <div class="alloc-info">
+                                <span class="alloc-name">Horde Corp Sponsorship</span>
+                                <span class="alloc-meta">IP Lockout Risk (Symbolic fail)</span>
+                            </div>
+                            <div class="alloc-metrics">
+                                <span style="font-weight:600;">$80k</span>
+                                <span class="drift-unstable">Sieve Fail</span>
+                            </div>
+                        </div>
+                        <div class="alloc-item active">
+                            <input type="checkbox" class="alloc-checkbox" checked data-id="scholar-guineapig" data-cost="25000" data-align="0.85" data-com="true">
+                            <div class="alloc-info">
+                                <span class="alloc-name">Trench LLC Scholarship</span>
+                                <span class="alloc-meta">Open-source alignment</span>
+                            </div>
+                            <div class="alloc-metrics">
+                                <span style="font-weight:600;">$25k</span>
+                                <span class="drift-stable">Sieve Pass</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="alloc-result">
+                        <div class="alloc-result-row">
+                            <span>Total Approved Funding:</span>
+                            <strong id="val-alloc-funding" class="gradient-text">$175,000</strong>
+                        </div>
+                        <div class="alloc-result-row">
+                            <span>Sieve Score (Avg Alignment):</span>
+                            <strong id="val-alloc-score">0.900</strong>
+                        </div>
+                        <div class="alloc-result-row">
+                            <span>Optimal Equipment Buy:</span>
+                            <span id="val-alloc-buy" class="drift-stable">High-Parity GPU Cluster</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
         <!-- Interactive Terminal Console -->
         <section id="terminal-section" class="terminal-section">
             <div class="section-header">
